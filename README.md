@@ -32,6 +32,6 @@ npm run dev
 
 ### View the website
 
-```https://code-x-interview-platform.vercel.app/
-```
+https://code-x-interview-platform.vercel.app/
+
 
