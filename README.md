@@ -29,3 +29,9 @@ STREAM_SECRET_KEY=
 ```shell
 npm run dev
 ```
+
+### View the website
+
+```https://code-x-interview-platform.vercel.app/
+```
+
